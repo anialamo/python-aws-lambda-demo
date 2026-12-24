@@ -1,0 +1,10 @@
+{
+    "action": "edit_product",
+    "product": {
+      "id": 4,
+      "name": "Ordenador sobremesa",
+      "description": "Rendimiento Insignia Core™ Ultra 9 285H: Arquitectura Intel® Serie 2 (16 núcleos/16 hilos, hasta 5,4 GHz) con gráficos de nueva generación Intel® Arc™ 140T para edición de vídeo profesional, creación visual avanzada y gaming AAA fluido en 1080p con máxima eficiencia energética.",
+      "price": 1799,
+      "stock": 200
+    }
+  }

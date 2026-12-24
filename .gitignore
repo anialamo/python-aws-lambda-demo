@@ -1,0 +1,8 @@
+.venv/
+lambda-deployment.zip
+pymysql/
+pymysql-1.2.4.dist-info/
+.cursor/
+.claude/
+__pycache__/
+*.pyc

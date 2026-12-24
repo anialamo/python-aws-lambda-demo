@@ -1,0 +1,9 @@
+{
+    "action": "add_product",
+    "product": {
+      "name": "Ordenador sobremesa",
+      "description": "El Mini PC Gaming Intel de Gama Alta, Galardonado por KitGuru.",
+      "price": 1399,
+      "stock": 200
+    }
+  }
